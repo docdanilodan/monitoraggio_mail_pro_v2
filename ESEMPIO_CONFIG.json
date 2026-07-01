@@ -1,0 +1,29 @@
+{
+  "imap_host": "imap.gmail.com",
+  "imap_port": 993,
+  "email_account": "INSERISCI_EMAIL_GMAIL",
+  "app_password": "INSERISCI_PASSWORD_APP_NON_CARICARE_SU_GITHUB",
+  "mailbox": "INBOX",
+  "giorni_da_controllare": 2,
+  "solo_non_lette": false,
+  "max_email_per_run": 100,
+  "cartella_base": "MONITORAGGIO MAIL/Mail scaricate",
+  "cartella_da_verificare": "MONITORAGGIO MAIL/Da verificare",
+  "evita_duplicati": true,
+  "crea_cliente_automatico": true,
+  "archivia_email_salvate": false,
+  "elimina_email_salvate": false,
+  "marca_lette_email_salvate": true,
+  "mittenti_monitorati": [
+    "elibetty731@gmail.com",
+    "Valentinaboratto82@gmail.com",
+    "stefano.faraone@eurofintechsrl.it",
+    "praticheBS@proton.me",
+    "sergio.pedolazzi@katudi.it",
+    "paolo.baldinelli@katudi.it",
+    "pratiche@katudi.it",
+    "niccolo.sovico@ener2crowd.com"
+  ],
+  "parole_chiave_priorita": ["contratto", "fattura", "KYC", "documentazione", "finanziamento", "visura", "bilancio"],
+  "aziende_pratiche": []
+}
